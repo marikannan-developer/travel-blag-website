@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TRAVEL BLOG</title>
+    <link rel="stylesheet" href="nav.css" />
+    <link rel="stylesheet" href="api.css" />
+  </head>
+
+  <body>
+    <nav class="nav">
+      <div class="logo">EXPLORE DAILY</div>
+
+      <input type="checkbox" id="menu-toggle" />
+      <label for="menu-toggle" class="menu-icon">&#9776;</label>
+
+      <ul class="menu">
+        <li><a href="">HOME</a></li>
+        <li><a href="blag/blag.html">BLOG</a></li>
+        <li><a href="blag/destination/destination.html">DESTINATIONS</a></li>
+        <li><a href="catagories.html">CATEGORIES</a></li>
+        <li><a href="contact.html">CONTACT</a></li>
+      </ul>
+    </nav>
+
+    <section class="api-search">
+      <h2>Search Country Information</h2>
+      <p>Type any country name to explore travel details.</p>
+
+      <div class="search-box">
+        <input id="countryInput" type="text" placeholder="Enter country name" />
+        <button onclick="searchCountry()">Search</button>
+      </div>
+
+      <div id="result"></div>
+    </section>
+
+    <section class="hero">
+      <div class="bg-video">
+        <video autoplay muted loop>
+          <source src="/5147455-hd_1080_1920_30fps.mp4" type="video/mp4" />
+        </video>
+      </div>
+
+      <div class="content">
+        <h1>Welcome Mapla!</h1>
+        <h1>EXPLORE. DREAM. DISCOVER.</h1>
+        <p>
+          This a Explore travel blog featuring beautiful destinations,new
+          experiences,and hidden places around the globe.
+        </p>
+        <p>Please tag along!</p>
+        <button onclick="blag()">EXPLORING</button>
+      </div>
+    </section>
+
+    <div class="img">
+      <div class="img1">
+        <a href="/navbar/blag/destination/destination.html">
+          <img src="/PICTURES/about.jpg" alt="" />
+        </a>
+        <h3>TRAVEL BLOG</h3>
+      </div>
+
+      <div class="img2">
+        <a href="/navbar/blag/destination/destination.html">
+          <img src="/PICTURES/blog.jpg" alt="" />
+        </a>
+        <h3>DESTINATIONS</h3>
+      </div>
+
+      <div class="img3">
+        <a href="/navbar/blag/destination/destination.html">
+          <img src="/PICTURES/blog.jpg" alt="" />
+        </a>
+        <h3>ABOUT</h3>
+      </div>
+    </div>
+
+    <div class="about">
+      <img src="/PICTURES/aboutpic.jpg" alt="" />
+
+      <div class="text">
+        <h1>Thanks For Looking!</h1>
+        <p>
+          I'm David Leiter, the guy behind this website. I'm an American who's
+          been traveling the world full time for 9 years now.
+        </p>
+        <p>
+          I started this travel blog in 2019 to document my own international
+          trips, share my photos, and help others learn how to travel the world
+          and find some really good spots off the beaten path.
+        </p>
+        <p>
+          All of the writing and pictures on this site come from my own personal
+          experience.
+        </p>
+        <p>
+          My second home is Bali, Indonesia, where I met my wife Intan, who’s a
+          Bali local. Now she joins me on these adventures too.
+        </p>
+        <p>
+          Together, we've done some bucket list hikes, climbed active volcanoes,
+          seen exotic wildlife, and visited some spectacular castles, temples,
+          and monuments around the world.
+        </p>
+        <p>
+          I haven't been everywhere, but it’s on my list. I hope this world
+          travel blog can help and inspire you in your own journeys as well!
+        </p>
+
+        <button onclick="contacts()">MORE ABOUT ME -----></button>
+
+        <div class="icons">
+          <img src="/PICTURES/INSTA.jfif" alt="" style="width: 50px" />
+          <img src="/PICTURES/FICON.jfif" alt="" style="width: 50px" />
+          <img src="/PICTURES/YT.jfif" alt="" style="width: 50px" />
+          <img src="/PICTURES/OIP (2).jfif" alt="" style="width: 50px" />
+        </div>
+      </div>
+    </div>
+
+    <div class="center">
+      <h1>Travel Guides</h1>
+      <h4>Popular travel blog posts & guides</h4>
+    </div>
+
+    <div class="pictures">
+      <img
+        src="https://cataas.com/cat"
+        width="300"
+        height="300"
+        alt="Random Cat"
+      />
+
+      <img
+        src="https://source.unsplash.com/random/800x600/?travel"
+        alt="Travel Image"
+      />
+
+      <img src="https://picsum.photos/300/300?random=2" />
+      <img src="https://picsum.photos/300/300?random=3" />
+      <img src="https://picsum.photos/300/300?random=1" />
+      <img src="https://picsum.photos/300/300?random=4" />
+      <img src="https://picsum.photos/300/300?random=5" />
+      <img src="https://picsum.photos/300/300?random=6" />
+      <img src="https://picsum.photos/300/300?random=7" />
+      <img src="https://picsum.photos/300/300?random=8" />
+      <img src="https://picsum.photos/300/300?random=9" />
+      <img src="https://picsum.photos/300/300?random=10" />
+      <img src="https://picsum.photos/300/300?random=11" />
+      <img src="https://picsum.photos/300/300?random=12" />
+      <img src="https://picsum.photos/300/300?random=13" />
+      <img src="https://picsum.photos/300/300?random=14" />
+      <img src="https://picsum.photos/300/300?random=15" />
+    </div>
+
+    <div class="center">
+      <h1>Hikes</h1>
+      <h4>Bucket list hiking guides</h4>
+    </div>
+
+    <div class="pictures2">
+      <img src="https://picsum.photos/300/300?hiking" />
+      <img src="https://picsum.photos/300/300?hiking=0" />
+      <img src="https://picsum.photos/300/300?hiking=1" />
+      <img src="https://picsum.photos/300/300?hiking=2" />
+      <img src="https://picsum.photos/300/300?hiking=3" />
+      <img src="https://picsum.photos/300/300?hiking=6" />
+      <img src="https://picsum.photos/300/300?hiking=7" />
+      <img src="https://picsum.photos/300/300?hiking=8" />
+      <img src="https://picsum.photos/300/300?hiking=9" />
+      <img src="https://picsum.photos/300/300?hiking=10" />
+      <img src="https://picsum.photos/300/300?hiking=11" />
+      <img src="https://picsum.photos/300/300?hiking=12" />
+    </div>
+
+    <div class="center">
+      <h1>Destinations</h1>
+      <h4>Pick a country and start exploring!</h4>
+    </div>
+
+    <div class="pictures3">
+      <img src="https://picsum.photos/300/300?nature" />
+      <img src="https://picsum.photos/300/300?nature=1" />
+      <img src="https://picsum.photos/300/300?nature=2" />
+      <img src="https://picsum.photos/300/300?nature=3" />
+      <img src="https://picsum.photos/300/300?nature=4" />
+      <img src="https://picsum.photos/300/300?nature=5" />
+      <img src="https://picsum.photos/300/300?nature=6" />
+      <img src="https://picsum.photos/300/300?nature=7" />
+      <img src="https://picsum.photos/300/300?nature" />
+    </div>
+
+    <div class="btn">
+      <a href="/navbar/blag/destination/destination.html">
+        <button>More Destination ----></button>
+      </a>
+    </div>
+
+    <div class="mount">
+      <a href="contact.html">
+        <img src="/PICTURES/mount.jpg" alt="" />
+      </a>
+
+      <div class="edit">
+        <h2>
+          GET IN TOUCH
+          <p>
+            Feel free to contact me if you have questions, comments, or
+            suggestions.
+          </p>
+          <p>I'll try to get back to you!</p>
+        </h2>
+      </div>
+    </div>
+
+    <div class="end">
+      <h6>The Explore Daily 2025</h6>
+      <a href="">Affilate Disclosures</a>
+      <a href="">Privacy Policy</a>
+      <a href="">Terms Of Use</a>
+
+      <p>
+        Some of the pages on my travel blog contain affiliate links. Whenever
+        you buy something through one of these links, I get a small commission
+        at no extra cost to you. As an affiliate, I only recommend products and
+        services that I feel are high quality and helpful to my readers. Thanks
+        for your support.
+      </p>
+    </div>
+
+    <script src="nav.js"></script>
+  </body>
+</html>
